@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.gameDiv{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:3px
+}
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
